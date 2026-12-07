@@ -2,6 +2,10 @@
 
 # Laravel Go Queue Management
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-queue-management?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-queue-management/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-queue-management/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-queue-management/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-queue-management?style=flat-square)](LICENSE.md)
+
 Inspect and manage [Laravel for Go](https://go.laravel.com) queues from code, the service behind a queue admin screen: pending jobs of database connections, failed jobs and job batches. The framework ships `queue:failed`, `queue:retry`, `queue:forget`, `queue:flush` and `queue:clear`, plus `queue.From(ctx).Failed()` and `queue.Retry` in code; this module adds what a screen needs on top: listing and deleting pending jobs, retrying every failed job and listing batches with their progress.
 
 Go port of [jeffersongoncalves/laravel-queue-management](https://github.com/jeffersongoncalves/laravel-queue-management).
